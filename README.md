@@ -4,8 +4,14 @@
 
 It was developed as a second project after [My Backgammon](https://github.com/oosiriiss/backgammon) implementation. The code was definitely better than th eprevious project, although still far from my current standards.
 
-**Showcase**
+## Showcase
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/3617b81a-57fa-4884-9660-b93afef70dbe" autoplay loop muted playsinline></video>
+</div>
 
+
+
+## What I've learned
 Building this game taught me several key concepts:
 * **Game architecture:** How to manage delta time, handle user input, update physics frame-by-frame and basic scene state machines.
 * **Collision Detection:** Both simple AABB collisions as well as more advanced raycasting collisions.
@@ -18,6 +24,7 @@ Building this game taught me several key concepts:
 - CMake 3.10 or newer
 - C11 compiler
 - Ninja build system (Optional but recommended)
+- SDL2 (Pulled with CMake's FetchContent)
 
 ## Building
 
@@ -47,21 +54,25 @@ This project is licensed under the MIT License. See the [License](./LICENSE) for
 
 **Different levels**
 
-[Level 1](./img/level_1.jpg)
-[Level 2](./img/level2.jpg)
-[Level 3](./img/level3.jpg)
+![Level 1](./img/level_1.jpg)
+![Level 2](./img/level2.jpg)
+![Level 3](./img/level3.jpg)
 
 **Animations**
-[Death animation](./img/died2.jpg)
+
+![Death animation](./img/died2.jpg)
 
 **Level picker**
-[Level picker](./img/choose_level.jpg)
+
+![Level picker](./img/choose_level.jpg)
 
 **Leaderboard**
-[Leaderboard](./img/leaderboard.jpg)
+
+![Leaderboard](./img/leaderboard.jpg)
 
 **Menu**
-[Menu](./img/menu.jpg)
+
+![Menu](./img/menu.jpg)
 
 
 
